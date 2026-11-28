@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "skills": {
+    "caption-writer": {
+      "source": "social-media-skills/skills",
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "sourceType": "github",
+      "skillPath": "skills/caption-writer/SKILL.md",
+      "computedHash": "65f7a77b3262c15312a9bca070f46e480fb8bb94225a2957e7acaeabec198304"
+    },
+    "content-calendar": {
+      "source": "social-media-skills/skills",
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "sourceType": "github",
+      "skillPath": "skills/content-calendar/SKILL.md",
+      "computedHash": "992cb2fd3e87fe8a6ea4fb2cd714d14c60b6294c9f3685ad8611a416a625b414"
+    },
+    "reels-script": {
+      "source": "social-media-skills/skills",
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "sourceType": "github",
+      "skillPath": "skills/reels-script/SKILL.md",
+      "computedHash": "86b79cd2c5bfc5787b685750ab5724fc523c4393680b2594ac9d4fdbf96358b7"
+    }
+  }
+}
